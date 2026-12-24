@@ -498,12 +498,12 @@ fun BanknoteStack(balance:Double) {
 
             // Denomination numerals and bank title
             drawLabel(denomination, left + 22.dp.toPx(), top + 27.dp.toPx(), 15.dp.toPx(), accent, true)
-            drawLabel("钱堆银行", left + 22.dp.toPx(), top + 43.dp.toPx(), 6.3.dp.toPx(), accent, true)
-            drawLabel("QIANDUI  YINHANG", left + 22.dp.toPx(), top + 54.dp.toPx(), 5.dp.toPx(), accent)
+            drawLabel("中国人民银行", left + 22.dp.toPx(), top + 43.dp.toPx(), 6.3.dp.toPx(), accent, true)
+            drawLabel("YUAN  RENMINBI", left + 22.dp.toPx(), top + 54.dp.toPx(), 5.dp.toPx(), accent)
             drawLabel(denomination, right - 27.dp.toPx(), bottom - 10.dp.toPx(), 10.dp.toPx(), accent, true)
 
             // Small serial-like ornamental marks
-            drawLabel("AA00000000", left + 22.dp.toPx(), bottom - 9.dp.toPx(), 4.5.dp.toPx(), accent.copy(alpha = 0.85f))
+            drawLabel("A  026  888888", left + 22.dp.toPx(), bottom - 9.dp.toPx(), 4.5.dp.toPx(), accent.copy(alpha = 0.85f))
         }
 
         // Front green notes make the pile visibly layered, like a stack of mixed bills.
